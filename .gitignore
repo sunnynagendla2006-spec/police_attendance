@@ -33,16 +33,3 @@ dist/
 .DS_Store
 *.local
 
-# Environment variables (keep local credentials private)
-.env
-!.env.example
-
-# IDE / OS
-.vscode/
-.idea/
-Thumbs.db
-Desktop.ini
-
-# Android / Mobile Binaries
-*.apk
-*.aab
